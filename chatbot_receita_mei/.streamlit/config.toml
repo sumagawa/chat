@@ -1,0 +1,18 @@
+# Configurações visuais do Streamlit
+# Este arquivo precisa ficar em: chatbot_receita_mei/.streamlit/config.toml
+
+[client]
+# "minimal" = deixa no menu de 3 pontinhos só a escolha de cores. O menu fica escondido
+# pelo app.py; a troca de tema é feita pelos botões "Claro" e "Escuro" da página.
+# Como o menu fica escondido, use F5 no navegador para ver mudanças feitas no código.
+toolbarMode = "minimal"
+
+# As cores precisam ser definidas separadamente para o tema claro e o escuro.
+# Assim o Streamlit mantém os dois temas disponíveis para os botões Claro e Escuro.
+# (Se usar só [theme] com "base", a troca de tema deixa de funcionar.)
+
+[theme.light]
+primaryColor = "#1351B4"
+
+[theme.dark]
+primaryColor = "#5992ED"
