@@ -19,7 +19,7 @@ Este chatbot é uma adaptação do chatbot Trabalho Garantido. Ele usa o mesmo R
    python -m pip install --upgrade pip
    python -m pip install -r requirements.txt
    ```
-5. **Configure a chave:** copie o `.env.exemplo`, renomeie a cópia para `.env` e troque o texto de exemplo pela sua chave: `GROQ_API_KEY=gsk_...`. Não deixe espaços nem aspas.
+5. **Configure a chave:** copie o arquivo `.env.exemplo` e renomeie a cópia para `.env`. Caso o arquivo `.env.exemplo` não exista, crie um novo arquivo chamado `.env` na mesma pasta do `app.py`. Em seguida, troque o texto de exemplo pela sua chave: `GROQ_API_KEY=gsk_...`. Não deixe espaços nem aspas.
 6. **Rode o chatbot:**
    ```
    python -m streamlit run app.py
@@ -40,6 +40,8 @@ Não use o botão ▶ (Run) do VS Code. O Streamlit precisa ser iniciado pelo co
 | `ModuleNotFoundError` | O ambiente virtual não está ativado. Repita o passo 3 |
 | Erro 429 ou de rate limit | A conta gratuita da Groq tem limite de uso por minuto. Espere um pouco e pergunte de novo |
 | Respostas estranhas depois de trocar PDFs | Apague a pasta `banco_chroma/` e rode de novo |
+| O terminal está na pasta errada | Entre na pasta onde está o arquivo `app.py` usando `cd .\chat-main\chatbot_receita_mei` e execute `python -m streamlit run app.py`. Outra opção é executar diretamente da pasta atual: `python -m streamlit run .\chat-main\chatbot_receita_mei\app.py`. |
+
 
 ## Interface
 - **Tela inicial:** botões com perguntas sugeridas. Clicar em um deles envia a pergunta.
